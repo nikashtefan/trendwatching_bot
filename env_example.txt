@@ -1,0 +1,30 @@
+# Telegram Bot Token (получить у @BotFather)
+TELEGRAM_BOT_TOKEN=your_bot_token_here
+
+# Твой Telegram ID (узнать у @userinfobot)
+USER_ID=your_telegram_id_here
+
+# База данных (по умолчанию SQLite)
+DATABASE_URL=sqlite+aiosqlite:///startup_scout.db
+
+# ===== AI API КЛЮЧИ (выбери один или несколько) =====
+
+# Groq API (бесплатно, для AI анализа)
+# Получить: https://console.groq.com/keys
+GROQ_API_KEY=your_groq_api_key_here
+
+# Serper API (бесплатно 2500 запросов/месяц для поиска)
+# Получить: https://serper.dev/
+SERPER_API_KEY=your_serper_api_key_here
+
+# ИЛИ Google Custom Search API (бесплатно 100 запросов/день)
+# Получить: https://developers.google.com/custom-search/v1/overview
+GOOGLE_API_KEY=your_google_api_key_here
+GOOGLE_CSE_ID=your_custom_search_engine_id_here
+
+# Настройки логирования
+LOG_LEVEL=INFO
+
+
+
+
